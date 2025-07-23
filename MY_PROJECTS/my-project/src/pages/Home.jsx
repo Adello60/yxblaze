@@ -2,7 +2,7 @@ import Layout from "../components/Layout";
 import { CiCalendar } from "react-icons/ci";
 import { LiaClipboardListSolid } from "react-icons/lia";
 import { IoMdTime } from "react-icons/io";
-import imageOne from "../assets/hero-image-AY4B8SCy.jpg";
+import imageOne from "../assets/hero-image.jpg";
 import { IoIosArrowRoundForward } from "react-icons/io";
 import Button from "../components/Button";
 import { features } from "../components/home";
